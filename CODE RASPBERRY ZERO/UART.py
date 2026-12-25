@@ -1,12 +1,7 @@
 #!usr/local/lib/python3.7/dist-packages/pyrebase
 import serial
 import pyrebase
-config ={
-    "apiKey": "REDACTED",
-    "authDomain": "homeenergy-430ac.firebaseapp.com",
-    "databaseURL": "https://homeenergy-430ac-default-rtdb.firebaseio.com/",
-    "storageBucket": "homeenergy-430ac.appspot.com"
-}
+from firebase_config import config
 ser = serial.Serial(
          port = '/dev/ttyUSB0',
          baudrate = 115200,
