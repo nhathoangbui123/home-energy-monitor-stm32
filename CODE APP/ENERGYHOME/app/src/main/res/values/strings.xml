@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">ENERGY HOME</string>
+    <string name="action_settings">Settings</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">CONTROL</string>
+    <string name="previous">ENERGY</string>
+
+    <string name="hello_first_fragment">DEVICE ENERGY</string>
+    <string name="hello_second_fragment">DEVICE CONTROL</string>
+    <string name="button">Button</string>
+    <string name="todo">TODO</string>
+    <string name="device_1">DEVICE 1</string>
+    <string name="d1on">ON</string>
+    <string name="d1off">OFF</string>
+    <string name="device_2">DEVICE 2</string>
+    <string name="d2on">ON</string>
+    <string name="d2off">OFF</string>
+    <string name="device_3">DEVICE 3</string>
+    <string name="d3off">OFF</string>
+    <string name="d3on">ON</string>
+    <string name="device_all">ALL DEVICE</string>
+    <string name="dalloff">OFF</string>
+    <string name="dallon">ON</string>
+    <string name="textview">HELLO</string>
+    <string name="txt">TextView</string>
+</resources>

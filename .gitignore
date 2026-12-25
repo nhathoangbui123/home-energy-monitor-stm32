@@ -1,0 +1,21 @@
+# IAR build output
+**/EWARM/*/Obj/
+**/EWARM/*/List/
+**/EWARM/*/Exe/
+**/EWARM/*.dep
+
+# Local settings
+firebase_config.py
+google-services.json
+local.properties
+
+# Android build output
+.gradle/
+.idea/
+/CODE APP/ENERGYHOME/build/
+/CODE APP/ENERGYHOME/app/build/
+/CODE APP/ENERGYHOME/app/release/
+
+__pycache__/
+.DS_Store
+Thumbs.db
